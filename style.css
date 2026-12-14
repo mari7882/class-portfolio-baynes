@@ -279,6 +279,11 @@ body.dark-mode h3 {
     text-shadow: none
 }
 
+body.dark-mode h4 {
+    color: rgb(0, 136, 255);
+    text-shadow: none
+}
+
 #theme-mode {
     top: 10px;
     right: 10px;
@@ -299,3 +304,26 @@ body.dark-mode h3 {
 #theme-mode:hover {
     transform: scale(1.1);
 }
+
+
+
+
+h4 {
+    color: rgb(2, 81, 176);
+    font-size: 17px;
+    padding: 20px;
+}
+
+
+#casestudy img {
+    display: block;
+    width: 80%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.517);
+    margin: 20px auto;
+}
+
+
+
+
